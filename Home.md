@@ -26,3 +26,22 @@ Press the button that says "Set ports to 80, 443 & 3306".
 Under "Run Apache/MySQL server as user:" ensure that your username is selected, e.g. "yourusername (Apache) / yourusername (MySQL)".
 
 Check only the top checkbox at the bottom of the "General" tab, leaving the bottom three unchecked.
+
+### Hosts
+Add a host (the plus sign in the bottom left). Name it app-dev.odysys.com. Towards the bottom-right there should be a "Document root" section. Select the "app" directory you cloned into your code folder.
+
+Now select the "SSL" tab (a sub-tab of "Hosts", found above where you set "Document root"). Check the "SSL" box and press "Create self-signed certificate" and select a sane folder for them to live in (probably the top level of your code folder).
+
+Add another host and name it hosting-dev.odysys.com. Set the "Document root" to the "hosting" directory you cloned into your code folder. In the "SSL" tab, check the "SSL" box and select the previously created .crt and .key files as appropriate.
+
+Repeat the previous step, but name the new host booking-dev.odysys.com and set the "Document root" to the "booking" directory you cloned into your code folder.
+
+### PHP
+Change "Default version" to 5.4.42.
+
+### MySQL
+Change the password to something that isn't "root".
+Check "Allow network access to MySQL" and then check "only from this Mac" underneath it.
+
+
+Now press the "Save" button in the bottom right (press "Yes" when asked to restart the servers).
