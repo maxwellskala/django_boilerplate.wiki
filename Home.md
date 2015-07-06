@@ -45,3 +45,11 @@ Check "Allow network access to MySQL" and then check "only from this Mac" undern
 
 
 Now press the "Save" button in the bottom right (press "Yes" when asked to restart the servers).
+
+## Setup Sequel Pro
+Still within the MAMP PRO window and its "MySQL" tab, press the "Sequel Pro" button at the bottom of the window (this will launch Sequel Pro).
+
+Now, in Sequel Pro select Database > Add Database (name it "dev_odysys"). Get ahold of a copy of the production database, and File > Import it.
+
+## Setup Netbeans
+To be continued.
