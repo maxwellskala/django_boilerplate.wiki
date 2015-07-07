@@ -56,11 +56,12 @@ Open Netbeans and choose File > New Project. Choose "PHP" from "Categories" and 
 
 Choose the "app" directory you cloned and click "Finish". Navigate to the "includes" directory in your newly opened file tree (to the left of the Netbeans screen under the "Projects" tab...you can close the Start Page). Open config-app.local.php and choose File > Save As, changing the name of the file by removing ".local" from it (your new file should now just be config-app.php).
 
-Open Terminal and navigate to wherever you cloned the "app" folder, then call execute "pwd" and copy the result (something like Users/yourname/yourcodefolder). Change the "SITE_ROOT" variable to the copied value, appending the name of the folder you're setting up (in this case "app", so the path will look something like 'Users/yourname/yourcodefolder/app'). Change APP_ROOT to the copied value, appending "app" (the SITE_ROOT path will change from project to project, i.e. from app to booking, but APP_ROOT should always point at the app directory). Now go through and inspect the remainder of the variables and ensure they're all sane (i.e. since you changed your default port numbers in MAMP PRO, you'll need to change anything that points to a port here). [Next time a dev gets onboarded there should definitely be a list taken of all the variables to change.]
+Open Terminal and navigate to wherever you cloned the "app" folder, then execute "pwd" and copy the result (something like Users/yourname/yourcodefolder). Change the "SITE_ROOT" variable to the copied value, appending the name of the folder you're setting up (in this case "app", so the path will look something like 'Users/yourname/yourcodefolder/app'). Change APP_ROOT to the copied value, appending "app" (the SITE_ROOT path will change from project to project, i.e. from app to booking, but APP_ROOT should always point at the app directory). Now go through and inspect the remainder of the variables and ensure they're all sane (i.e. since you changed your default port numbers in MAMP PRO, you'll need to change anything that points to a port here). [Next time a dev gets onboarded there should definitely be a list taken of all the variables to change.]
 
 Repeat these steps (starting with File > New Project) for the other two folders you cloned, being sure to set SITE_ROOT and APP_ROOT as appropriate.
 
 In your Netbeans projects tree, open config.php (in app/includes) and paste the following lines right below the first line (which starts with <?php):
+
     //define('DEBUG', 1);
     ini_set('error_reporting', E_ALL);
     ini_set('display_errors', true);
