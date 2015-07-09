@@ -1,1 +1,1 @@
-This is the boilerplate code to hook up Django and Backbone.js stack used by Testive.
+This is the boilerplate code to hook up the Django and Backbone.js stack used by Testive.
